@@ -7,8 +7,10 @@ This file tracks my progress as I solve LeetCode problems.
 
 ## Progress Summary
 
-- Total Problems Completed: 0
-- Easy: 0
+## Progress Summary
+
+- Total Problems Completed: 1/8
+- Easy: 1
 - Medium: 0
 - Hard: 0
 
@@ -16,7 +18,7 @@ This file tracks my progress as I solve LeetCode problems.
 
 | Date | Problem | Topic | Difficulty | Status | Time Taken |
 |---|---|---|---|---|---|
-| 02/12/2026 | Two Sum | Arrays | Easy | Pending | - |
+| 02/12/2026 | Two Sum | Arrays | Easy | ✅ Solved | [10min] |
 | 02/12/2026 | Reverse String | Strings | Easy | Pending | - |
 | 02/12/2026 | Valid Anagram | Strings | Easy | Pending | - |
 | 02/12/2026 | Best Time to Buy and Sell Stock | Arrays | Easy | Pending | - |
