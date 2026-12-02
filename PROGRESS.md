@@ -1,0 +1,30 @@
+# LeetCode Progress Tracker
+
+**Name:** Yashas Patil O B  
+**Language:** C++
+
+This file tracks my progress as I solve LeetCode problems.
+
+## Progress Summary
+
+- Total Problems Completed: 0
+- Easy: 0
+- Medium: 0
+- Hard: 0
+
+## Problem Tracking Table
+
+| Date | Problem | Topic | Difficulty | Status | Time Taken |
+|---|---|---|---|---|---|
+| 02/12/2026 | Two Sum | Arrays | Easy | Pending | - |
+| 02/12/2026 | Reverse String | Strings | Easy | Pending | - |
+| 02/12/2026 | Valid Anagram | Strings | Easy | Pending | - |
+| 02/12/2026 | Best Time to Buy and Sell Stock | Arrays | Easy | Pending | - |
+| 02/12/2026 | Longest Common Prefix | Strings | Easy | Pending | - |
+| 02/12/2026 | Binary Search | Basic Algorithms | Easy | Pending | - |
+| 02/12/2026 | Move Zeroes | Arrays | Easy | Pending | - |
+| 02/12/2026 | Valid Parentheses | Stacks | Easy | Pending | - |
+
+## Learning Notes
+
+I will update this tracker after completing and testing each problem. The status and time taken will reflect my actual progress.
