@@ -22,7 +22,7 @@ This file tracks my progress as I solve LeetCode problems.
 | 02/12/2026 | Reverse String | Strings | Easy | Solved |[15min]|
 | 02/12/2026 | Valid Anagram | Strings | Easy | Solved | [20min] |
 | 02/12/2026 | Best Time to Buy and Sell Stock | Arrays | Easy | Solved | [20min] |
-| 02/12/2026 | Longest Common Prefix | Strings | Easy | Pending | - |
+| 02/12/2026 | Longest Common Prefix | Strings | Easy | Solved | [30min] |
 | 02/12/2026 | Binary Search | Basic Algorithms | Easy | Pending | - |
 | 02/12/2026 | Move Zeroes | Arrays | Easy | Pending | - |
 | 02/12/2026 | Valid Parentheses | Stacks | Easy | Pending | - |
