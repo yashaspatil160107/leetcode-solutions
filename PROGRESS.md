@@ -25,7 +25,7 @@ This file tracks my progress as I solve LeetCode problems.
 | 02/12/2026 | Longest Common Prefix | Strings | Easy | Solved | [30min] |
 | 02/12/2026 | Binary Search | Basic Algorithms | Easy | Solved | [30min] |
 | 02/12/2026 | Move Zeroes | Arrays | Easy | Solved | [30min] |
-| 02/12/2026 | Valid Parentheses | Stacks | Easy | Solved | [] |
+| 02/12/2026 | Valid Parentheses | Stacks | Easy | Solved | [30min] |
 
 ## Learning Notes
 
